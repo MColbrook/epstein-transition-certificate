@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this certificate."
+title: "Computational certificate for The FCC–BCC transition for the three-dimensional Epstein zeta function"
+type: software
+authors:
+  - family-names: Colbrook
+    given-names: Matthew J.
+repository-code: "https://github.com/MColbrook/epstein-transition-certificate"

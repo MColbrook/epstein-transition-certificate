@@ -1,0 +1,7 @@
+Gauss [2.6210917e-25 +/- 4.72e-33]
+space [2.2385937e-32 +/- 6.77e-41]
+scale [1.4929738e-21 +/- 1.03e-29]
+Taylor [2.7679724e-17 +/- 4.42e-25]
+Normalized right derivative at FCC/BCC crossing in [0.0005359888811565 +/- 7.90e-17]
+BCC-FCC difference divided by z: lower bound [0.00053598888 +/- 1.16e-12] error [5.5408092e-17 +/- 4.70e-25]
+shortest-pair cusp d <= [0.659949000000000000000000000000000000000000000000000000000 +/- 1.92e-58] endpoint margin [1.8610600e-7 +/- 3.66e-15]
